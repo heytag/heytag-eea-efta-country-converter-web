@@ -79,6 +79,10 @@ The variable logic is built to handle inconsistent data sources common in web tr
 * **Input:** `""` or `"USA"`
 * **Output:** Returns the configured **Default Return Value** (or `undefined`).
 
+[!TIP]
+> **Multilingual Support:** This template is available in **German** and **English**. 
+> It recognizes country names in both languages (e.g., it accepts both **"Deutschland"** and **"Germany"**).
+
 ---
 
 ## Configuration
