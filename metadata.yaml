@@ -2,5 +2,5 @@ homepage: "https://heytag.de"
 documentation: "https://heytag.de/gtm-vorlagen/heytag-ewr-efta-laender-konverter-web"
 versions:
   # Latest version
-  - sha: 
+  - sha: 98ce586297f7892ce276ed9afd09f3e39092c31f
     changeNotes: Initial release.
