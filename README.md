@@ -1,4 +1,4 @@
-# Heytag EEA/EFTA Country Code Transformer (Web)
+# Heytag EEA/EFTA Country Converter (Web)
 
 A lightweight and robust Google Tag Manager (Web) variable template designed to standardize country data. It transforms various country inputs into standardized ISO formats or E.164-compliant phone prefixes, specifically optimized for the European Economic Area (EEA) and EFTA states.
 
